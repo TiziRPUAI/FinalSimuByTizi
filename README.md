@@ -115,23 +115,7 @@ stateDiagram-v2
 
 ---
 
-## 5. Instalación y Ejecución en 1 Clic
-
-1. **Clonar el repositorio** y abrir la carpeta raíz en **Unity 6** (desarrollado en `6000.0.48f1` / compatible con `6000.4.1f1`).
-2. En la barra superior del Editor, ejecutar el menú:
-   ```text
-   TP Final -> Generar Simulador Sísmico
-   ```
-   Esto genera y guarda automáticamente `Assets/Scenes/SeismicSimulatorScene.unity`, los materiales URP en `Assets/Generated/Materials/`, las texturas procedurales en `Assets/Generated/Textures/` y verifica en Consola `Auditoría: 0 referencias nulas`.
-3. Presionar **Play**, aguardar ~0.75 s hasta que el estado pase a **`LISTO (UNIONES ARMADAS)`** y probar los **4 Presets** de la barra superior:
-   - **`1: Resonancia`** — Sismo senoidal $0.25\,\text{m}$ a $1.50\,\text{Hz}$ sin TMD (`Colapsado`).
-   - **`2: Den Hartog`** — Mismo sismo con `SlidingTMD` óptimo (`Estable`, 0 fracturas).
-   - **`3: Gemelas`** — Duelo simultáneo Torre A (sin TMD) vs. Torre B (con TMD).
-   - **`4: El Centro+PID`** — Sismo sintético biaxial (X + 30% Z) controlado por `ActiveTMD_PID` (`Estable`).
-
----
-
-## 6. Persistencia JSON Offline y Exportación CSV
+## 5. Persistencia JSON Offline y Exportación CSV
 
 Los ensayos se guardan automáticamente al finalizar en `Application.persistentDataPath/seismic_simulation_history.json` (ruta impresa en Console por `LocalJsonSimulationRepository`):
 
@@ -182,7 +166,7 @@ Desde el modal **Historial, A/B y CSV**, los botones **Exportar Ensayo CSV** y *
 
 ---
 
-## 7. Controles de Cámara, Paneles y Atajos
+## 6. Controles de Cámara, Paneles y Atajos
 
 | Control / Atajo | Acción |
 | :--- | :--- |
